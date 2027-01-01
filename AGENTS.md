@@ -15,7 +15,7 @@ import '@jspiner/self-hosted-ui/styles.css'; // once, at the app entry
 import { Button, ToastProvider } from '@jspiner/self-hosted-ui';
 ```
 
-Wrap the app in `<ToastProvider>` if anything calls `useToast()`. Requires React 19.
+Wrap the app in `<ToastProvider>` if anything calls `useToast()`. When a tab bar or a bottom action is fixed to the bottom of the screen, set `--shu-toast-offset` on `:root` to its height plus a gap so toasts appear above it. Requires React 19.
 
 ## Hard rules
 
@@ -147,7 +147,7 @@ Keep page shells, business-aware compositions (an order status label), thin wrap
 
 Generated UI looks generated because every undecided spot gets the most common value. Before adding any element, answer: what stops working if this is removed? If the answer is "it looks empty", leave it out.
 
-Decide first, then build: the screen's purpose, its single most important action, and the real content. Use the sample admin (`apps/admin` in the source repository) as the reference for how screens are composed. After building, do a second pass that only removes things.
+Decide first, then build: the screen's purpose, its single most important action, and the real content. Use the samples in the source repository as the reference for how screens are composed: `apps/admin` (back office with a sidebar), `apps/mobile` (phone app with a tab bar), `apps/inbox` (three-pane tool), `apps/apply` (multi-step form). After building, do a second pass that only removes things.
 
 Never:
 

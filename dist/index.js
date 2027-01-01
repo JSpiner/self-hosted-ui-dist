@@ -1168,9 +1168,9 @@ function si({ as: e = "span", level: t = "t5", weight: n = "regular", color: r =
 	});
 }
 var ci = {
-	control: "_control_1ebtj_1",
-	textarea: "_textarea_1ebtj_38",
-	autoGrow: "_autoGrow_1ebtj_61"
+	control: "_control_1gqe8_1",
+	textarea: "_textarea_1gqe8_38",
+	autoGrow: "_autoGrow_1gqe8_61"
 };
 // src/components/TextArea/TextArea.tsx
 function li({ invalid: e, autoGrow: t = !1, rows: n = 3, className: r, style: i, ...a }) {
@@ -1187,7 +1187,8 @@ function li({ invalid: e, autoGrow: t = !1, rows: n = 3, className: r, style: i,
 			...a,
 			...s,
 			rows: n,
-			className: w(ci.textarea, t && ci.autoGrow)
+			className: w(ci.textarea, t && ci.autoGrow),
+			style: t ? { "--_rows": n } : void 0
 		})
 	});
 }
@@ -1260,12 +1261,12 @@ function di({ variant: e = "box", size: t = "md", invalid: n, leading: r, traili
 	});
 }
 var Q = {
-	viewport: "_viewport_tg0d6_1",
-	toast: "_toast_tg0d6_15",
-	icon: "_icon_tg0d6_44",
-	text: "_text_tg0d6_63",
-	title: "_title_tg0d6_67",
-	description: "_description_tg0d6_74"
+	viewport: "_viewport_18vll_1",
+	toast: "_toast_18vll_15",
+	icon: "_icon_18vll_44",
+	text: "_text_18vll_63",
+	title: "_title_18vll_67",
+	description: "_description_18vll_74"
 };
 // src/components/Toast/Toast.tsx
 function ea() {
