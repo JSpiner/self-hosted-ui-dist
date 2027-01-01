@@ -1,6 +1,7 @@
 import type { ComponentPropsWithRef } from 'react';
 export interface SwitchProps extends Omit<ComponentPropsWithRef<'input'>, 'type' | 'size'> {
-    size?: 'sm' | 'md';
+    /** `lg` is the touch size: a larger track in a row at least 44px tall. */
+    size?: 'sm' | 'md' | 'lg';
 }
 /**
  * An on/off setting that applies immediately. For a choice that is submitted

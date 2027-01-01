@@ -13,6 +13,10 @@ export interface MenuItemProps extends Omit<ComponentProps<typeof BaseMenu.Item>
     className?: string;
 }
 declare function MenuItem({ tone, className, ...rest }: MenuItemProps): import("react").JSX.Element;
+export interface MenuRadioItemProps extends Omit<ComponentProps<typeof BaseMenu.RadioItem>, 'className'> {
+    className?: string;
+}
+declare function MenuRadioItem({ className, children, closeOnClick, ...rest }: MenuRadioItemProps): import("react").JSX.Element;
 declare function MenuGroupLabel({ className, ...rest }: Omit<ComponentProps<typeof BaseMenu.GroupLabel>, 'className'> & {
     className?: string;
 }): import("react").JSX.Element;
@@ -26,6 +30,10 @@ export declare const Menu: {
     Trigger: BaseMenu.Trigger;
     Content: typeof MenuContent;
     Item: typeof MenuItem;
+    /** One choice among several, such as an assignee or a sort order. Wrap `RadioItem`s and give it `value`. */
+    RadioGroup: <Value = any>(props: BaseMenu.RadioGroup.Props<Value>) => React.JSX.Element;
+    /** Shows a check when its `value` is the group's value. */
+    RadioItem: typeof MenuRadioItem;
     Group: import("react").ForwardRefExoticComponent<Omit<import("@base-ui/react").MenuGroupProps, "ref"> & import("react").RefAttributes<HTMLDivElement>>;
     GroupLabel: typeof MenuGroupLabel;
     Separator: typeof MenuSeparator;

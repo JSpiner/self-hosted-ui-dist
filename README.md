@@ -10,8 +10,8 @@ A React design system for building several projects with one consistent look: de
 The package is not on the npm registry. It is released to a GitHub repository, [self-hosted-ui-dist](https://github.com/JSpiner/self-hosted-ui-dist), and installed from a version tag:
 
 ```sh
-npm install github:JSpiner/self-hosted-ui-dist#v1.0.0
-# or: bun add github:JSpiner/self-hosted-ui-dist#v1.0.0
+npm install github:JSpiner/self-hosted-ui-dist#v1.1.0
+# or: bun add github:JSpiner/self-hosted-ui-dist#v1.1.0
 ```
 
 It installs under its own name, `@jspiner/self-hosted-ui`, so imports look the same as for any package. To upgrade, install again with the new tag.
@@ -29,14 +29,14 @@ The stylesheet is imported once, at the app entry. The font is not bundled: load
 
 ### Components
 
-| Area     | Components                                                                                                   |
-| -------- | ------------------------------------------------------------------------------------------------------------ |
-| Actions  | `Button`, `TextButton`, `IconButton`, `BottomCTA`, `Menu`                                                    |
-| Forms    | `Field`, `TextInput`, `TextArea`, `Select`, `Checkbox`, `RadioGroup`, `Switch`, `SegmentedControl`, `Slider` |
-| Overlays | `Modal`, `BottomSheet`, `AlertDialog`, `ConfirmDialog`, `Popover`, `Tooltip`, `useToast`                     |
-| Display  | `Text`, `Badge`, `Card`, `Divider`, `Table`, `Skeleton`, `Spinner`, `ProgressBar`                            |
-| Layout   | `TopBar`, `SectionHeader`, `ListRow`, `Tabs`                                                                 |
-| Motion   | `AnimatedNumber`, `Collapse`, `Reveal`, `Carousel`                                                           |
+| Area     | Components                                                                                                                 |
+| -------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Actions  | `Button`, `TextButton`, `IconButton`, `BottomCTA`, `Menu`                                                                  |
+| Forms    | `Field`, `FieldGroup`, `TextInput`, `TextArea`, `Select`, `Checkbox`, `RadioGroup`, `Switch`, `SegmentedControl`, `Slider` |
+| Overlays | `Modal`, `BottomSheet`, `AlertDialog`, `ConfirmDialog`, `Popover`, `Tooltip`, `useToast`                                   |
+| Display  | `Text`, `Badge`, `Card`, `Divider`, `Table`, `Skeleton`, `Spinner`, `ProgressBar`                                          |
+| Layout   | `TopBar`, `SectionHeader`, `ListRow`, `Tabs`                                                                               |
+| Motion   | `AnimatedNumber`, `Collapse`, `Reveal`, `Carousel`                                                                         |
 
 Requires React 19. Overlays and a few controls are built on [Base UI](https://base-ui.com) for keyboard and screen-reader behaviour.
 

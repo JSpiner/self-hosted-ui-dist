@@ -6,6 +6,11 @@ export interface ToastOptions {
     type?: ToastType;
     /** Milliseconds before it closes by itself. Defaults to the provider's `duration`. */
     duration?: number;
+    /** One short action, such as undo. Pressing it closes the toast. */
+    action?: {
+        label: string;
+        onClick: () => void;
+    };
 }
 export interface ToastProviderProps {
     /** Default time on screen, in milliseconds. */

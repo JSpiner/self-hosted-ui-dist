@@ -12,6 +12,28 @@ export interface FieldProps extends Omit<HTMLAttributes<HTMLDivElement>, 'childr
 }
 /** Gives a control its label, help text and error, and links them for assistive technology. */
 export declare function Field({ label, description, error, required, disabled, id, className, children, ...rest }: FieldProps): import("react").JSX.Element;
+interface FieldGroupContextValue {
+    labelId: string;
+    describedBy: string | undefined;
+    invalid: boolean;
+}
+export interface FieldGroupProps extends Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+    label: ReactNode;
+    /** Help text shown under the controls. */
+    description?: ReactNode;
+    /** Error text. When set, it replaces the description. */
+    error?: ReactNode;
+    required?: boolean;
+    /** `RadioGroup`, several `Checkbox`es, a `Switch`, a `Slider` or a `SegmentedControl`. */
+    children: ReactNode;
+}
+/**
+ * `Field` for controls that are not one text box: a set of radios or checkboxes, a switch, a slider.
+ * It names the set for assistive technology and shows the help or error text under it.
+ */
+export declare function FieldGroup({ label, description, error, required, id, className, children, ...rest }: FieldGroupProps): import("react").JSX.Element;
+/** For a control with no label of its own, such as a slider thumb: the ids of the surrounding `FieldGroup`. */
+export declare function useFieldGroup(): FieldGroupContextValue | null;
 interface ControlProps {
     id?: string;
     disabled?: boolean;

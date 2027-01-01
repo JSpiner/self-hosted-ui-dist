@@ -7,7 +7,7 @@ Rules for coding agents (and people) building screens with this design system. F
 Install from the release repository by version tag (the package is not on the npm registry):
 
 ```sh
-npm install github:JSpiner/self-hosted-ui-dist#v1.0.0
+npm install github:JSpiner/self-hosted-ui-dist#v1.1.0
 ```
 
 ```tsx
@@ -22,7 +22,7 @@ Wrap the app in `<ToastProvider>` if anything calls `useToast()`. When a tab bar
 1. Never hard-code a colour, font size, spacing, radius, shadow or duration. Use a `--shu-*` CSS variable.
 2. Use semantic colours (`--shu-color-label-*`, `-background-*`, `-fill-*`, `-line-*`, `-primary-*`, `-status-*`), not palette steps (`--shu-color-blue-500`). Palette steps are only for charts.
 3. Use an existing component before writing a new one. Do not restyle a component's internals; pass `className` for layout only (margin, width, grid placement).
-4. Every control needs an accessible name. Wrap inputs in `<Field label="…">`; give `aria-label` to `IconButton`, `Slider`, `ProgressBar`, `Carousel`, `SegmentedControl`, `RadioGroup` and unlabelled inputs.
+4. Every control needs an accessible name. Wrap inputs in `<Field label="…">` and sets of radios, checkboxes, a switch or a slider in `<FieldGroup label="…">`; give `aria-label` to `IconButton`, a `Slider` outside a `FieldGroup`, `ProgressBar`, `Carousel`, `SegmentedControl`, `RadioGroup` and unlabelled inputs.
 5. One `fill` `Button` per screen. It is ink-coloured. The second action next to it is `variant="outline"`; several low-key actions in a row are `variant="weak"` or `TextButton`.
 6. Do not add a dark-mode branch. Tokens change with the theme; if something looks wrong in dark mode, the wrong token was used.
 7. Animate only `transform` and `opacity`, with `--shu-duration-*` / `--shu-easing-*` or a `--shu-spring-{name}` + `--shu-spring-{name}-duration` pair. Respect `prefers-reduced-motion`.
@@ -82,38 +82,41 @@ Desktop page skeleton:
 
 ## Which component
 
-| Situation                                        | Use                                                     |
-| ------------------------------------------------ | ------------------------------------------------------- |
-| Main action                                      | `Button`                                                |
-| Light inline action                              | `TextButton`                                            |
-| Icon-only action                                 | `IconButton` (+ `Tooltip`)                              |
-| Main action pinned to the bottom                 | `BottomCTA` with `Button size="xl"`                     |
-| Several actions behind one button                | `Menu`                                                  |
-| On/off applied immediately                       | `Switch`                                                |
-| Agreement or multi-select in a form              | `Checkbox`                                              |
-| One of 2–5, all visible                          | `RadioGroup` + `Radio`                                  |
-| One of 2–5 that changes the view at once         | `SegmentedControl`                                      |
-| One of 6+                                        | `Select`                                                |
-| Number in a range                                | `Slider`                                                |
-| Text entry                                       | `Field` + `TextInput` / `TextArea`                      |
-| Switch between views                             | `Tabs`                                                  |
-| Focused task on a wide screen                    | `Modal`                                                 |
-| The same on mobile                               | `BottomSheet`                                           |
-| Yes/no before something happens                  | `ConfirmDialog` (`tone="danger"` for destructive)       |
-| Must-acknowledge notice                          | `AlertDialog`                                           |
-| Result of an action                              | `useToast().show(…)`                                    |
-| Extra detail next to a button                    | `Popover`                                               |
-| Loading with known layout / unknown / measurable | `Skeleton` / `Spinner` / `ProgressBar`                  |
-| Waiting on a pressed button                      | `<Button loading>` (never `disabled` for this)          |
-| Status or category label                         | `Badge`                                                 |
-| Changing amount                                  | `AnimatedNumber`                                        |
-| Screen top bar / section title / list row        | `TopBar` / `SectionHeader` / `ListRow`                  |
-| Separator                                        | `Divider` (`variant="section"` between screen sections) |
-| Tabular data                                     | `Table` with native `thead`/`tbody`/`tr`/`th`/`td`      |
-| A box holding one list, form or object           | `Card` (`padding="none"` around a `Table`)              |
-| Swipeable cards                                  | `Carousel`                                              |
-| Expand/collapse                                  | `Collapse`                                              |
-| Reveal on scroll (landing pages only)            | `Reveal`                                                |
+| Situation                                                          | Use                                                      |
+| ------------------------------------------------------------------ | -------------------------------------------------------- |
+| Main action                                                        | `Button`                                                 |
+| Light inline action                                                | `TextButton`                                             |
+| Icon-only action                                                   | `IconButton` (+ `Tooltip`)                               |
+| Main action pinned to the bottom                                   | `BottomCTA` with `Button size="xl"`                      |
+| Several actions behind one button                                  | `Menu`                                                   |
+| On/off applied immediately                                         | `Switch`                                                 |
+| Agreement or multi-select in a form                                | `Checkbox`                                               |
+| One of 2–5, all visible                                            | `RadioGroup` + `Radio`                                   |
+| One of 2–5 that changes the view at once                           | `SegmentedControl`                                       |
+| One of 6+                                                          | `Select`                                                 |
+| Number in a range                                                  | `Slider`                                                 |
+| Text entry                                                         | `Field` + `TextInput` / `TextArea`                       |
+| Label, help and error for radios, checkboxes, a switch or a slider | `FieldGroup`                                             |
+| One of several inside a menu (assignee, sort)                      | `Menu.RadioGroup` + `Menu.RadioItem`                     |
+| Undo after an action                                               | `useToast().show({ title, action: { label, onClick } })` |
+| Switch between views                                               | `Tabs`                                                   |
+| Focused task on a wide screen                                      | `Modal`                                                  |
+| The same on mobile                                                 | `BottomSheet`                                            |
+| Yes/no before something happens                                    | `ConfirmDialog` (`tone="danger"` for destructive)        |
+| Must-acknowledge notice                                            | `AlertDialog`                                            |
+| Result of an action                                                | `useToast().show(…)`                                     |
+| Extra detail next to a button                                      | `Popover`                                                |
+| Loading with known layout / unknown / measurable                   | `Skeleton` / `Spinner` / `ProgressBar`                   |
+| Waiting on a pressed button                                        | `<Button loading>` (never `disabled` for this)           |
+| Status or category label                                           | `Badge`                                                  |
+| Changing amount                                                    | `AnimatedNumber`                                         |
+| Screen top bar / section title / list row                          | `TopBar` / `SectionHeader` / `ListRow`                   |
+| Separator                                                          | `Divider` (`variant="section"` between screen sections)  |
+| Tabular data                                                       | `Table` with native `thead`/`tbody`/`tr`/`th`/`td`       |
+| A box holding one list, form or object                             | `Card` (`padding="none"` around a `Table`)               |
+| Swipeable cards                                                    | `Carousel`                                               |
+| Expand/collapse                                                    | `Collapse`                                               |
+| Reveal on scroll (landing pages only)                              | `Reveal`                                                 |
 
 ## When nothing fits
 
@@ -138,6 +141,8 @@ Keep page shells, business-aware compositions (an order status label), thin wrap
 
 - `Modal.Content`, `BottomSheet.Content` require `title`.
 - `Field` passes `id`, `disabled`, `required`, invalid state and the message link to the control inside it. `error` set means invalid.
+- `FieldGroup` takes the same `label`, `description`, `error` and `required` and names everything inside it as one group. A `Slider` inside it needs no `aria-label`.
+- Touch screens: `size="lg"` on `TextInput`, `Select`, `TextArea`, `Checkbox`, `RadioGroup`, `Switch`, `SegmentedControl` and `Button`. Toolbars and table headers: `size="sm"` on `TextInput`, `Select`, `Button`, `IconButton`.
 - `Select` and `SegmentedControl` take `items={[{ value, label }]}` and `value` / `defaultValue` / `onValueChange`.
 - Theme: `applyTheme('light' | 'dark' | 'system')` for the whole page; `<ThemeProvider theme>` for a subtree (portalled overlays follow the page theme).
 - The project's hue: after importing `styles.css`, set `--shu-color-brand-normal`, `-strong`, `-subtle` on `:root, [data-theme]` (point them at palette steps such as `var(--shu-color-orange-500)` and they adapt to dark). Override `--shu-color-primary-*` only if buttons must be coloured too.

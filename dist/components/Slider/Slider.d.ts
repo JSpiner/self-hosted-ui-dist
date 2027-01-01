@@ -10,9 +10,12 @@ export interface SliderProps {
     step?: number;
     disabled?: boolean;
     name?: string;
-    /** Required: names the slider for assistive technology. */
-    'aria-label': string;
+    /** Names the slider for assistive technology. Not needed inside a `FieldGroup`, whose label is used. */
+    'aria-label'?: string;
+    'aria-labelledby'?: string;
+    'aria-describedby'?: string;
+    id?: string;
     className?: string;
 }
 /** Picks a number from a range by dragging. Arrow keys step; Home and End jump to the ends. */
-export declare function Slider({ value, defaultValue, onValueChange, onValueCommitted, min, max, step, disabled, name, 'aria-label': ariaLabel, className, }: SliderProps): import("react").JSX.Element;
+export declare function Slider({ value, defaultValue, onValueChange, onValueCommitted, min, max, step, disabled, name, 'aria-label': ariaLabel, 'aria-labelledby': labelledBy, 'aria-describedby': describedBy, id, className, }: SliderProps): import("react").JSX.Element;

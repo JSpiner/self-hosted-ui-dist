@@ -2,7 +2,8 @@ import type { ComponentPropsWithRef, CSSProperties, ReactNode } from 'react';
 export interface TextInputProps extends Omit<ComponentPropsWithRef<'input'>, 'size'> {
     /** `box` is a framed field; `line` is an underline, for large single-question screens. */
     variant?: 'box' | 'line';
-    size?: 'md' | 'lg';
+    /** `sm` (28px) fits toolbars and table headers; `lg` (44px) is the touch size. */
+    size?: 'sm' | 'md' | 'lg';
     /** Marks the value as wrong. Inside a `Field` with an `error` this is set for you. */
     invalid?: boolean;
     /** Content before the text, such as an icon or a unit. */
