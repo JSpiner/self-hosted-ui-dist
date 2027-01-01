@@ -1,8 +1,24 @@
 {
   "name": "@jspiner/self-hosted-ui",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "React design system: tokens, theming (light/dark) and components.",
+  "keywords": [
+    "react",
+    "design-system",
+    "components",
+    "design-tokens",
+    "dark-mode"
+  ],
   "license": "MIT",
+  "homepage": "https://jspiner.github.io/self-hosted-ui/",
+  "bugs": {
+    "url": "https://github.com/JSpiner/self-hosted-ui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JSpiner/self-hosted-ui.git",
+    "directory": "packages/ui"
+  },
   "type": "module",
   "sideEffects": [
     "**/*.css",
@@ -26,11 +42,6 @@
     },
     "./styles.css": "./dist/styles.css",
     "./package.json": "./package.json"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/jspiner/self-hosted-ui.git",
-    "directory": "packages/ui"
   },
   "peerDependencies": {
     "react": ">=19",

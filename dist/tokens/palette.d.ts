@@ -1,5 +1,6 @@
 /**
- * Global colour palette. Values follow the Toss colour scale (light and dark).
+ * Global colour palette. The chromatic families follow the Toss colour scale (light and dark).
+ * The greys are neutral, with no hue, so colour is left for state.
  * Each family is "adaptive": the same step name resolves to a different value per theme,
  * so step 900 is always the strongest contrast against the background.
  */
@@ -8,28 +9,28 @@ export type ColorStep = (typeof colorSteps)[number];
 export declare const palette: {
     readonly grey: {
         readonly light: {
-            readonly 50: '#f9fafb';
-            readonly 100: '#f2f4f6';
-            readonly 200: '#e5e8eb';
-            readonly 300: '#d1d6db';
-            readonly 400: '#b0b8c1';
-            readonly 500: '#8b95a1';
-            readonly 600: '#6b7684';
-            readonly 700: '#4e5968';
-            readonly 800: '#333d4b';
-            readonly 900: '#191f28';
+            readonly 50: '#fafafa';
+            readonly 100: '#f4f4f4';
+            readonly 200: '#e8e8e8';
+            readonly 300: '#d4d4d4';
+            readonly 400: '#a3a3a3';
+            readonly 500: '#8a8a8a';
+            readonly 600: '#6b6b6b';
+            readonly 700: '#474747';
+            readonly 800: '#2a2a2a';
+            readonly 900: '#0d0d0d';
         };
         readonly dark: {
-            readonly 50: '#202027';
-            readonly 100: '#2c2c35';
-            readonly 200: '#3c3c47';
-            readonly 300: '#4d4d59';
-            readonly 400: '#62626d';
-            readonly 500: '#7e7e87';
-            readonly 600: '#9e9ea4';
-            readonly 700: '#c3c3c6';
-            readonly 800: '#e4e4e5';
-            readonly 900: '#ffffff';
+            readonly 50: '#1f1f1f';
+            readonly 100: '#292929';
+            readonly 200: '#363636';
+            readonly 300: '#464646';
+            readonly 400: '#606060';
+            readonly 500: '#808080';
+            readonly 600: '#a3a3a3';
+            readonly 700: '#c6c6c6';
+            readonly 800: '#e5e5e5';
+            readonly 900: '#fafafa';
         };
     };
     readonly blue: {
@@ -217,27 +218,27 @@ export declare const palette: {
     /** Translucent grey, for fills and overlays that must sit on any surface. */
     readonly greyAlpha: {
         readonly light: {
-            readonly 50: 'rgba(0, 23, 51, 0.02)';
-            readonly 100: 'rgba(2, 32, 71, 0.05)';
-            readonly 200: 'rgba(0, 27, 55, 0.1)';
-            readonly 300: 'rgba(0, 29, 58, 0.18)';
-            readonly 400: 'rgba(0, 25, 54, 0.31)';
-            readonly 500: 'rgba(3, 24, 50, 0.46)';
-            readonly 600: 'rgba(0, 19, 43, 0.58)';
-            readonly 700: 'rgba(3, 18, 40, 0.7)';
-            readonly 800: 'rgba(0, 12, 30, 0.8)';
-            readonly 900: 'rgba(2, 9, 19, 0.91)';
+            readonly 50: 'rgba(0, 0, 0, 0.03)';
+            readonly 100: 'rgba(0, 0, 0, 0.06)';
+            readonly 200: 'rgba(0, 0, 0, 0.1)';
+            readonly 300: 'rgba(0, 0, 0, 0.16)';
+            readonly 400: 'rgba(0, 0, 0, 0.3)';
+            readonly 500: 'rgba(0, 0, 0, 0.46)';
+            readonly 600: 'rgba(0, 0, 0, 0.58)';
+            readonly 700: 'rgba(0, 0, 0, 0.72)';
+            readonly 800: 'rgba(0, 0, 0, 0.84)';
+            readonly 900: 'rgba(0, 0, 0, 0.95)';
         };
         readonly dark: {
-            readonly 50: 'rgba(209, 209, 253, 0.05)';
-            readonly 100: 'rgba(217, 217, 255, 0.11)';
-            readonly 200: 'rgba(222, 222, 255, 0.19)';
-            readonly 300: 'rgba(224, 224, 255, 0.27)';
-            readonly 400: 'rgba(232, 232, 253, 0.36)';
-            readonly 500: 'rgba(242, 242, 255, 0.47)';
-            readonly 600: 'rgba(248, 248, 255, 0.6)';
-            readonly 700: 'rgba(253, 253, 255, 0.75)';
-            readonly 800: 'rgba(253, 253, 254, 0.89)';
+            readonly 50: 'rgba(255, 255, 255, 0.04)';
+            readonly 100: 'rgba(255, 255, 255, 0.08)';
+            readonly 200: 'rgba(255, 255, 255, 0.13)';
+            readonly 300: 'rgba(255, 255, 255, 0.2)';
+            readonly 400: 'rgba(255, 255, 255, 0.32)';
+            readonly 500: 'rgba(255, 255, 255, 0.46)';
+            readonly 600: 'rgba(255, 255, 255, 0.6)';
+            readonly 700: 'rgba(255, 255, 255, 0.75)';
+            readonly 800: 'rgba(255, 255, 255, 0.89)';
             readonly 900: '#ffffff';
         };
     };

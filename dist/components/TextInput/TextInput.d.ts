@@ -1,6 +1,6 @@
 import type { ComponentPropsWithRef, CSSProperties, ReactNode } from 'react';
 export interface TextInputProps extends Omit<ComponentPropsWithRef<'input'>, 'size'> {
-    /** `box` is a filled frame; `line` is an underline, for large single-question screens. */
+    /** `box` is a framed field; `line` is an underline, for large single-question screens. */
     variant?: 'box' | 'line';
     size?: 'md' | 'lg';
     /** Marks the value as wrong. Inside a `Field` with an `error` this is set for you. */

@@ -13,28 +13,28 @@ var e = [
 ], t = {
 	grey: {
 		light: {
-			50: "#f9fafb",
-			100: "#f2f4f6",
-			200: "#e5e8eb",
-			300: "#d1d6db",
-			400: "#b0b8c1",
-			500: "#8b95a1",
-			600: "#6b7684",
-			700: "#4e5968",
-			800: "#333d4b",
-			900: "#191f28"
+			50: "#fafafa",
+			100: "#f4f4f4",
+			200: "#e8e8e8",
+			300: "#d4d4d4",
+			400: "#a3a3a3",
+			500: "#8a8a8a",
+			600: "#6b6b6b",
+			700: "#474747",
+			800: "#2a2a2a",
+			900: "#0d0d0d"
 		},
 		dark: {
-			50: "#202027",
-			100: "#2c2c35",
-			200: "#3c3c47",
-			300: "#4d4d59",
-			400: "#62626d",
-			500: "#7e7e87",
-			600: "#9e9ea4",
-			700: "#c3c3c6",
-			800: "#e4e4e5",
-			900: "#ffffff"
+			50: "#1f1f1f",
+			100: "#292929",
+			200: "#363636",
+			300: "#464646",
+			400: "#606060",
+			500: "#808080",
+			600: "#a3a3a3",
+			700: "#c6c6c6",
+			800: "#e5e5e5",
+			900: "#fafafa"
 		}
 	},
 	blue: {
@@ -221,27 +221,27 @@ var e = [
 	},
 	greyAlpha: {
 		light: {
-			50: "rgba(0, 23, 51, 0.02)",
-			100: "rgba(2, 32, 71, 0.05)",
-			200: "rgba(0, 27, 55, 0.1)",
-			300: "rgba(0, 29, 58, 0.18)",
-			400: "rgba(0, 25, 54, 0.31)",
-			500: "rgba(3, 24, 50, 0.46)",
-			600: "rgba(0, 19, 43, 0.58)",
-			700: "rgba(3, 18, 40, 0.7)",
-			800: "rgba(0, 12, 30, 0.8)",
-			900: "rgba(2, 9, 19, 0.91)"
+			50: "rgba(0, 0, 0, 0.03)",
+			100: "rgba(0, 0, 0, 0.06)",
+			200: "rgba(0, 0, 0, 0.1)",
+			300: "rgba(0, 0, 0, 0.16)",
+			400: "rgba(0, 0, 0, 0.3)",
+			500: "rgba(0, 0, 0, 0.46)",
+			600: "rgba(0, 0, 0, 0.58)",
+			700: "rgba(0, 0, 0, 0.72)",
+			800: "rgba(0, 0, 0, 0.84)",
+			900: "rgba(0, 0, 0, 0.95)"
 		},
 		dark: {
-			50: "rgba(209, 209, 253, 0.05)",
-			100: "rgba(217, 217, 255, 0.11)",
-			200: "rgba(222, 222, 255, 0.19)",
-			300: "rgba(224, 224, 255, 0.27)",
-			400: "rgba(232, 232, 253, 0.36)",
-			500: "rgba(242, 242, 255, 0.47)",
-			600: "rgba(248, 248, 255, 0.6)",
-			700: "rgba(253, 253, 255, 0.75)",
-			800: "rgba(253, 253, 254, 0.89)",
+			50: "rgba(255, 255, 255, 0.04)",
+			100: "rgba(255, 255, 255, 0.08)",
+			200: "rgba(255, 255, 255, 0.13)",
+			300: "rgba(255, 255, 255, 0.2)",
+			400: "rgba(255, 255, 255, 0.32)",
+			500: "rgba(255, 255, 255, 0.46)",
+			600: "rgba(255, 255, 255, 0.6)",
+			700: "rgba(255, 255, 255, 0.75)",
+			800: "rgba(255, 255, 255, 0.89)",
 			900: "#ffffff"
 		}
 	}
@@ -259,32 +259,29 @@ r = (e) => `${e / 16}rem`, i = {
 	sans: "\"Pretendard Variable\", Pretendard, -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Segoe UI\", Roboto, \"Noto Sans KR\", \"Malgun Gothic\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
 	mono: "ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"
 }, a = {
-	light: 300,
 	regular: 400,
 	medium: 500,
 	semibold: 600,
 	bold: 700
 }, o = {
-	t1: [30, 40],
-	st1: [29, 38],
-	st2: [28, 37],
-	st3: [27, 36],
-	t2: [26, 35],
-	st4: [25, 34],
-	st5: [24, 33],
-	st6: [23, 32],
-	t3: [22, 31],
-	st7: [21, 30],
-	t4: [20, 29],
-	st8: [19, 28],
-	st9: [18, 27],
-	t5: [17, 25.5],
-	st10: [16, 24],
-	t6: [15, 22.5],
-	st11: [14, 21],
-	t7: [13, 19.5],
-	st12: [12, 18],
-	st13: [11, 16.5]
+	t1: [28, 36],
+	st1: [27, 35],
+	st2: [26, 34],
+	st3: [25, 33],
+	t2: [24, 32],
+	st4: [23, 31],
+	st5: [22, 30],
+	st6: [21, 29],
+	t3: [20, 28],
+	st7: [19, 27],
+	t4: [18, 26],
+	st8: [17, 25],
+	t5: [16, 24],
+	st9: [15, 22],
+	t6: [14, 20],
+	st10: [13, 18],
+	t7: [12, 16],
+	st11: [11, 14]
 }, s = Object.fromEntries([
 	0,
 	2,
@@ -304,12 +301,12 @@ r = (e) => `${e / 16}rem`, i = {
 	xs: r(4),
 	sm: r(6),
 	md: r(8),
-	lg: r(12),
-	xl: r(16),
-	"2xl": r(24),
+	lg: r(10),
+	xl: r(12),
+	"2xl": r(16),
 	full: "9999px"
 }, l = {
-	feedback: "0.2s",
+	feedback: "0.12s",
 	fade: "0.2s",
 	disclosure: "0.2s",
 	"disclosure-exit": "0.14s",
@@ -336,6 +333,7 @@ r = (e) => `${e / 16}rem`, i = {
 	xl: 1600
 }, p = {
 	"border-width": "1px",
+	"tracking-tight": "-0.015em",
 	"focus-ring-width": "2px",
 	"focus-ring-offset": "2px",
 	"touch-target-min": "44px"
@@ -351,36 +349,40 @@ r = (e) => `${e / 16}rem`, i = {
 	"label-disable": h("grey", 400),
 	"background-normal": {
 		light: "#ffffff",
-		dark: "#17171c"
+		dark: "#171717"
 	},
 	"background-alternative": {
-		light: "#f2f4f6",
-		dark: "#101013"
+		light: "#fafafa",
+		dark: "#111111"
 	},
 	"background-elevated": {
 		light: "#ffffff",
-		dark: "#202027"
-	},
-	"background-elevated-alternative": {
-		light: "#f9fafb",
-		dark: "#2c2c35"
+		dark: "#1f1f1f"
 	},
 	"background-floating": {
 		light: "#ffffff",
-		dark: "#2c2c35"
+		dark: "#242424"
 	},
 	"fill-alternative": h("greyAlpha", 50),
 	"fill-normal": h("greyAlpha", 100),
 	"fill-strong": h("greyAlpha", 200),
-	"line-alternative": h("grey", 100),
-	"line-normal": h("grey", 200),
-	"line-strong": h("grey", 300),
-	"primary-normal": h("blue", 500),
-	"primary-hover": h("blue", 600),
-	"primary-pressed": h("blue", 700),
-	"primary-label": "#ffffff",
-	"primary-subtle": h("blue", 50),
-	"primary-subtle-label": h("blue", 600),
+	"line-alternative": h("greyAlpha", 100),
+	"line-normal": h("greyAlpha", 200),
+	"line-strong": h("greyAlpha", 300),
+	"primary-normal": {
+		light: "#171717",
+		dark: "#ededed"
+	},
+	"primary-label": {
+		light: "#fafafa",
+		dark: "#171717"
+	},
+	"primary-subtle": h("greyAlpha", 100),
+	"primary-subtle-label": h("grey", 900),
+	"brand-normal": h("blue", 500),
+	"brand-strong": h("blue", 600),
+	"brand-subtle": h("blue", 50),
+	"brand-label": "#ffffff",
 	"status-positive": h("green", 500),
 	"status-positive-subtle": h("green", 50),
 	"status-cautionary": h("orange", 500),
@@ -391,36 +393,42 @@ r = (e) => `${e / 16}rem`, i = {
 	"status-info": h("blue", 500),
 	"status-info-subtle": h("blue", 50),
 	...g,
-	"inverse-background": h("grey", 900),
+	"inverse-background": {
+		light: "#1f1f1f",
+		dark: "#f4f4f4"
+	},
 	"inverse-label": {
 		light: "#ffffff",
-		dark: "#17171c"
+		dark: "#141414"
 	},
-	"inverse-primary": h("blue", 400),
 	"static-white": "#ffffff",
 	"static-black": "#000000",
 	"material-dimmer": {
-		light: "rgba(0, 0, 0, 0.2)",
-		dark: "rgba(0, 0, 0, 0.56)"
+		light: "rgba(0, 0, 0, 0.32)",
+		dark: "rgba(0, 0, 0, 0.6)"
 	},
 	"interaction-inactive": h("grey", 400),
-	"interaction-disable": h("grey", 100),
+	link: h("blue", 600),
 	"focus-ring": h("blue", 500)
 }, v = {
+	xs: {
+		light: "0 1px 2px rgba(0, 0, 0, 0.06)",
+		dark: "0 1px 2px rgba(0, 0, 0, 0.4)"
+	},
 	sm: {
-		light: "0 1px 2px rgba(0, 12, 30, 0.08)",
+		light: "0 1px 2px rgba(0, 0, 0, 0.05)",
 		dark: "0 1px 2px rgba(0, 0, 0, 0.4)"
 	},
 	md: {
-		light: "0 4px 12px rgba(0, 12, 30, 0.08), 0 1px 2px rgba(0, 12, 30, 0.04)",
+		light: "0 8px 24px rgba(0, 0, 0, 0.1), 0 2px 6px rgba(0, 0, 0, 0.06)",
 		dark: "0 4px 12px rgba(0, 0, 0, 0.48), 0 1px 2px rgba(0, 0, 0, 0.32)"
 	},
 	lg: {
-		light: "0 8px 24px rgba(0, 12, 30, 0.12), 0 2px 4px rgba(0, 12, 30, 0.04)",
+		light: "0 8px 28px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.04)",
 		dark: "0 8px 24px rgba(0, 0, 0, 0.56), 0 2px 4px rgba(0, 0, 0, 0.32)"
 	},
 	xl: {
-		light: "0 16px 40px rgba(0, 12, 30, 0.16), 0 4px 8px rgba(0, 12, 30, 0.06)",
+		light: "0 20px 48px rgba(0, 0, 0, 0.16), 0 4px 8px rgba(0, 0, 0, 0.05)",
 		dark: "0 16px 40px rgba(0, 0, 0, 0.64), 0 4px 8px rgba(0, 0, 0, 0.4)"
 	}
 }, 

@@ -6,8 +6,10 @@ type WithClassName<T> = Omit<T, 'className'> & {
 export interface TabsListProps extends WithClassName<ComponentProps<typeof BaseTabs.List>> {
     /** Tabs share the full width equally, instead of sizing to their labels. */
     fullWidth?: boolean;
+    /** `line` is an underlined row across a page; `chip` is a row of chips above a list it filters. */
+    variant?: 'line' | 'chip';
 }
-declare function TabsList({ fullWidth, className, children, ...rest }: TabsListProps): import("react").JSX.Element;
+declare function TabsList({ fullWidth, variant, className, children, ...rest }: TabsListProps): import("react").JSX.Element;
 declare function Tab({ className, ...rest }: WithClassName<ComponentProps<typeof BaseTabs.Tab>>): import("react").JSX.Element;
 declare function TabPanel({ className, ...rest }: WithClassName<ComponentProps<typeof BaseTabs.Panel>>): import("react").JSX.Element;
 /**

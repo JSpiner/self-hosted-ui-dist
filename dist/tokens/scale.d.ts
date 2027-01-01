@@ -4,7 +4,6 @@ export declare const fontFamily: {
     readonly mono: 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace';
 };
 export declare const fontWeight: {
-    readonly light: 300;
     readonly regular: 400;
     readonly medium: 500;
     readonly semibold: 600;
@@ -12,29 +11,27 @@ export declare const fontWeight: {
 };
 /**
  * Type scale in px as [font size, line height].
- * t1–t7 are the main levels; st1–st13 are the in-between steps.
+ * t1–t7 are the main levels, on a 2px/4px ladder; st1–st11 are the odd sizes in between.
  */
 export declare const typographyPx: {
-    readonly t1: readonly [30, 40];
-    readonly st1: readonly [29, 38];
-    readonly st2: readonly [28, 37];
-    readonly st3: readonly [27, 36];
-    readonly t2: readonly [26, 35];
-    readonly st4: readonly [25, 34];
-    readonly st5: readonly [24, 33];
-    readonly st6: readonly [23, 32];
-    readonly t3: readonly [22, 31];
-    readonly st7: readonly [21, 30];
-    readonly t4: readonly [20, 29];
-    readonly st8: readonly [19, 28];
-    readonly st9: readonly [18, 27];
-    readonly t5: readonly [17, 25.5];
-    readonly st10: readonly [16, 24];
-    readonly t6: readonly [15, 22.5];
-    readonly st11: readonly [14, 21];
-    readonly t7: readonly [13, 19.5];
-    readonly st12: readonly [12, 18];
-    readonly st13: readonly [11, 16.5];
+    readonly t1: readonly [28, 36];
+    readonly st1: readonly [27, 35];
+    readonly st2: readonly [26, 34];
+    readonly st3: readonly [25, 33];
+    readonly t2: readonly [24, 32];
+    readonly st4: readonly [23, 31];
+    readonly st5: readonly [22, 30];
+    readonly st6: readonly [21, 29];
+    readonly t3: readonly [20, 28];
+    readonly st7: readonly [19, 27];
+    readonly t4: readonly [18, 26];
+    readonly st8: readonly [17, 25];
+    readonly t5: readonly [16, 24];
+    readonly st9: readonly [15, 22];
+    readonly t6: readonly [14, 20];
+    readonly st10: readonly [13, 18];
+    readonly t7: readonly [12, 16];
+    readonly st11: readonly [11, 14];
 };
 export type TypographyLevel = keyof typeof typographyPx;
 declare const spaceSteps: readonly [0, 2, 4, 6, 8, 10, 12, 16, 20, 24, 32, 40, 48, 64];
@@ -51,7 +48,7 @@ export declare const radius: {
 };
 /** Durations are named by what moves, not by speed, so one role can be retuned everywhere. */
 export declare const duration: {
-    readonly feedback: '0.2s';
+    readonly feedback: '0.12s';
     readonly fade: '0.2s';
     readonly disclosure: '0.2s';
     readonly 'disclosure-exit': '0.14s';
@@ -83,6 +80,7 @@ export declare const breakpoints: {
 };
 export declare const misc: {
     readonly 'border-width': '1px';
+    readonly 'tracking-tight': '-0.015em';
     readonly 'focus-ring-width': '2px';
     readonly 'focus-ring-offset': '2px';
     readonly 'touch-target-min': '44px';
